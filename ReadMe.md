@@ -1,5 +1,41 @@
-# 💫 About Me:
-# Hi there, I'm Dipen Shah 👋<br><br>### Senior Python Backend Engineer | AWS Cloud Engineer | AI/GenAI Enthusiast<br><br>I'm a Python backend and cloud engineer with 9+ years of experience building scalable applications, enterprise software, and cloud-native solutions.<br><br>I enjoy working across the complete software development lifecycle — from architecture and development to infrastructure provisioning, deployment, migration, and production support.<br><br>My experience spans Python backend development, AWS Serverless, Odoo ERP, mobile application development, and AI-powered engineering tools.<br><br>## A little about me<br><br>🔭 **Currently working on:** Python backend systems, AWS Serverless applications, and a local AI-powered code review system.<br><br>🤝 **Looking to collaborate on:** Python, AWS, open-source AI, and developer productivity projects.<br><br>🛠️ **Happy to help with:** Python backend development, AWS cloud architecture, Odoo ERP customization, migration, and end-to-end deployments.<br><br>🌱 **Currently learning:** Open-source LLMs, local AI models, AI agents, RAG, and intelligent developer tools.<br><br>💬 **Ask me about:** Python, Django, Flask, FastAPI, Tornado, AWS Serverless, AWS CDK, Odoo ERP, Kivy, PostgreSQL, DynamoDB, and Amazon Neptune.<br><br>⚡ **Fun fact:** I enjoy building complete solutions — from backend architecture and ERP customization to cloud infrastructure, mobile applications, and production deployments.<br><br>## Technical interests<br><br>- **Backend:** Python, Django, Flask, FastAPI, Tornado, REST APIs<br>- **Cloud & DevOps:** AWS, Serverless, AWS CDK (Python), Docker, Linux, CI/CD<br>- **ERP:** Odoo customization, migration, development, hosting, and configuration<br>- **Databases:** PostgreSQL, MySQL, DynamoDB, Amazon Neptune<br>- **Mobile & Frontend:** Kivy, JavaScript, Vue.js, Nuxt.js<br>- **AI & GenAI:** Ollama, Qwen2.5-Coder, local LLMs, AI agents, RAG, and AI workflow orchestration<br><br>## Current focus<br><br>Building a local-first AI-powered PR reviewer using Python, Ollama, and Qwen2.5-Coder — exploring repository-aware code analysis, structured review findings, and AI-assisted developer productivity.<br><br>I believe in continuous learning, practical innovation, and building software that solves real-world problems.<br><br>
+
+# 👋 Hi, I'm Dipen Shah
+
+### Senior Python Full-Stack Engineer | AWS Cloud Engineer | AI/GenAI Enthusiast
+
+I’m a software engineer with 9+ years of experience building scalable applications, enterprise solutions, and cloud-native systems.
+
+From developing interactive web applications with Vue.js to building Python backends, customizing Odoo ERP, and deploying AWS Serverless solutions, I enjoy turning complex requirements into practical, end-to-end solutions.
+
+## 💫 About Me
+
+🔭 **Currently working on:** Python backend systems, Vue.js applications, AWS Serverless, and a local AI-powered code review system.
+
+🤝 **Looking to collaborate on:** Python, Vue.js, AWS, open-source AI, and full-stack development projects.
+
+🛠️ **Happy to help with:** Full-stack development, AWS cloud architecture, Odoo ERP customization, migrations, and end-to-end deployments.
+
+🌱 **Currently exploring:** Open-source LLMs, local AI models, AI agents, RAG, and intelligent developer tools.
+
+💬 **Ask me about:** Python, Django, Flask, FastAPI, Tornado, Vue.js, Nuxt.js, AWS Serverless, AWS CDK (Python), Odoo ERP, Kivy, PostgreSQL, DynamoDB, and Amazon Neptune.
+
+⚡ **Fun fact:** 30+ technical interviews | 9+ years of engineering experience | Building solutions from frontend to cloud infrastructure.
+
+## 🚀 What I Bring to the Table
+
+- **Full-Stack Development:** Python, Vue.js, Nuxt.js, REST APIs, and end-to-end application development.
+- **Cloud Engineering:** AWS Serverless, AWS CDK, Infrastructure as Code, cloud deployments, and automation.
+- **Enterprise Solutions:** Odoo ERP customization, new module development, migration, hosting, and configuration.
+- **Mobile Development:** Building mobile applications using Kivy.
+- **AI Engineering:** Local LLMs, Ollama, Qwen2.5-Coder, AI-powered code review, and workflow orchestration.
+
+## 🧠 Current Focus
+
+Building a local-first AI-powered PR reviewer using Python, Ollama, and Qwen2.5-Coder.
+
+Exploring repository-aware code analysis, intelligent review workflows, and ways to make AI-assisted software development more reliable and privacy-friendly.
+
+I enjoy learning new technologies, solving real-world engineering problems, and building tools that make development more efficient.
 
 
 ## 🌐 Socials:
@@ -16,12 +52,9 @@
 ![](https://github-profile-trophy.vercel.app/?username=dshah31eic&theme=default&no-frame=false&no-bg=true&margin-w=4)
 
 ### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=dshah31eic&limit=5&theme=dark&combine_all_yearly_contributions=true)
+> "⚡ Great software isn't just written. It's engineered, refined, and continuously improved."
+>
+> — Dipen Shah
 
 ---
-[![](https://komarev.com/ghpvc/?username=dshah31eic&icon=0&color=0)](https://visitcount.itsvg.in)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
